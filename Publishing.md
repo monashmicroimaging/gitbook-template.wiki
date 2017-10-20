@@ -1,7 +1,7 @@
 ## Publishing via GitHub Pages
 The template repository contains a script (`publish_gitbook.sh`) that automates building of the book, rebasing the local `gh-pages` branch on the remote `gh-pages` branch and then pushing to the origin.
 
-Before we can run this script, we must establish the remote `gh-pages` branch on the GitHub repository.
+Before we can run this script, we must establish the remote `gh-pages` branch on the GitHub repository. Note: you only have to do this the very first time.
 ```
 git checkout —orphan gh-pages
     
